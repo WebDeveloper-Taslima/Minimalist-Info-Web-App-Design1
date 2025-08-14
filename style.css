@@ -1,0 +1,58 @@
+/* -------- RC Theme (Tommy-style clean + green accents) -------- */
+:root{
+  --rc-green: #1f8a4c;
+  --rc-mint: #86e7b4;
+  --rc-gradient: linear-gradient(135deg, var(--rc-mint), var(--rc-green));
+}
+
+.app-pills .nav-link.active{
+  background: var(--rc-gradient);
+  color: #0b0f12;
+  font-weight: 600;
+  border: 0;
+}
+.app-pills .nav-link{ border-radius: 999px; }
+
+.card{
+  border: 1px solid rgba(0,0,0,.08);
+  box-shadow: 0 6px 24px rgba(0,0,0,.06);
+  border-radius: 16px;
+}
+.card .card-header{
+  background: rgba(0,0,0,.02);
+  border-bottom: 1px dashed rgba(0,0,0,.1);
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.kpi .card-body{
+  background: radial-gradient(1200px 1200px at -20% -40%, rgba(31,138,76,.08), transparent 40%);
+  border-radius: 14px;
+}
+
+/* Dropzone */
+.dropzone{
+  border: 2px dashed rgba(0,0,0,.15);
+  border-radius: 14px;
+  transition: .2s ease all;
+}
+.dropzone.dragover{
+  border-color: var(--rc-green);
+  background: rgba(31,138,76,.06);
+}
+
+/* Sortable visual */
+.dragging{
+  opacity: .5 !important;
+}
+.placeholder{
+  border: 2px dashed var(--rc-green);
+  border-radius: 12px;
+  min-height: 120px;
+}
+
+/* Dark theme adjustments */
+:root[data-bs-theme="dark"] .card{ border-color: rgba(255,255,255,.1); box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+:root[data-bs-theme="dark"] .card .card-header{ background: rgba(255,255,255,.02); border-color: rgba(255,255,255,.12); }
+:root[data-bs-theme="dark"] .dropzone{ border-color: rgba(255,255,255,.2); }
+:root[data-bs-theme="dark"] .dropzone.dragover{ background: rgba(134,231,180,.08); }
